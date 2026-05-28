@@ -1,0 +1,10 @@
+.btn-navy{
+    background-color: navy;
+    color:white;
+}
+.btn-navy:hover{
+    border-color:navy!important;
+    background-color: white;
+    color:navy;
+    box-shadow: 2px 2px 3px grey;
+}
